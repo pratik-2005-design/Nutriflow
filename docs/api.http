@@ -1,0 +1,45 @@
+@base = http://127.0.0.1:8080/api
+@client = 1
+@date = 2026-12-28
+
+### Replace date with the selected demo day
+POST {{base}}/login
+Content-Type: application/json
+
+{"name":"Ananya Rao","password":"01"}
+
+### Retain the session cookie for subsequent requests
+GET {{base}}/clients/{{client}}
+
+###
+GET {{base}}/dashboard/summary
+
+###
+GET {{base}}/clients/{{client}}/active-plan?date={{date}}
+
+###
+GET {{base}}/clients/{{client}}/daily-summary?date={{date}}
+
+###
+GET {{base}}/clients/{{client}}/weekly-summary?endDate={{date}}
+
+###
+GET {{base}}/clients/{{client}}/reports?from={{date}}&to={{date}}
+
+### Creates one food. Reuse the UUID only for an identical retry.
+POST {{base}}/meal-logs/batch
+Content-Type: application/json
+
+{"requestId":"1f6d9e78-6da4-49d8-bc9e-565956fa49b7","clientId":{{client}},"mealDate":"{{date}}","mealType":"Lunch","items":[{"quantity":"1 bowl","foodName":"Demo rice","calories":250,"entryType":"MANUAL","isVerified":true}]}
+
+### Read-only local reply
+POST {{base}}/ai/chat
+Content-Type: application/json
+
+{"clientId":{{client}},"date":"{{date}}","locale":"en","message":"Daily totals","turns":[]}
+
+### Calls Gemini when configured
+POST {{base}}/ai/parse-meal
+Content-Type: application/json
+
+{"clientId":{{client}},"date":"{{date}}","message":"Two dosas and one cup of tea"}

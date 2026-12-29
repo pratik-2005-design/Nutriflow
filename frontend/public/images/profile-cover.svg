@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" preserveAspectRatio="xMidYMid slice" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#065f46"/>
+      <stop offset="48%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#15803d"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="0.2" cy="0.2" r="0.5">
+      <stop offset="0%" stop-color="#6ee7b7" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#6ee7b7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="0.88" cy="0.75" r="0.55">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#fde68a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="280" fill="url(#bg)"/>
+  <rect width="1200" height="280" fill="url(#orb1)"/>
+  <rect width="1200" height="280" fill="url(#orb2)"/>
+  <!-- Flowing botanical waves -->
+  <path d="M0 198C210 132 420 264 670 184C910 108 1060 200 1200 154V280H0Z" fill="#ffffff" fill-opacity="0.06"/>
+  <path d="M0 226C250 176 480 278 760 212C980 160 1100 220 1200 190V280H0Z" fill="#ffffff" fill-opacity="0.08"/>
+  <!-- Stylized leaf silhouettes on right -->
+  <g stroke="#a7f3d0" stroke-opacity="0.28" stroke-width="2" fill="#a7f3d0" fill-opacity="0.08">
+    <path d="M980 260C950 180 1000 95 1090 60C1110 140 1060 225 980 260Z"/>
+    <path d="M980 260L1078 76" fill="none"/>
+    <path d="M1065 250C1068 188 1118 140 1185 130C1180 195 1130 242 1065 250Z"/>
+    <path d="M1065 250L1172 142" fill="none"/>
+  </g>
+  <!-- Subtle dot grid accent -->
+  <g fill="#ffffff" fill-opacity="0.16">
+    <circle cx="80" cy="54" r="3"/><circle cx="116" cy="54" r="3"/><circle cx="152" cy="54" r="3"/>
+    <circle cx="80" cy="90" r="3"/><circle cx="116" cy="90" r="3"/><circle cx="152" cy="90" r="3"/>
+    <circle cx="860" cy="48" r="2.5"/><circle cx="892" cy="48" r="2.5"/><circle cx="924" cy="48" r="2.5"/>
+    <circle cx="860" cy="80" r="2.5"/><circle cx="892" cy="80" r="2.5"/><circle cx="924" cy="80" r="2.5"/>
+  </g>
+</svg>

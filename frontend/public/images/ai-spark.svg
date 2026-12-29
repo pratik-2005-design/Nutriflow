@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <radialGradient id="aiOrb" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#86efac"/>
+      <stop offset="48%" stop-color="#16a34a"/>
+      <stop offset="100%" stop-color="#065f46"/>
+    </radialGradient>
+  </defs>
+  <circle cx="60" cy="60" r="54" stroke="#16a34a" stroke-opacity="0.18" stroke-width="1.5" stroke-dasharray="4 6"/>
+  <circle cx="60" cy="60" r="40" fill="#16a34a" fill-opacity="0.1"/>
+  <circle cx="60" cy="60" r="28" fill="url(#aiOrb)"/>
+  <path d="M60 44L63.8 56.2L76 60L63.8 63.8L60 76L56.2 63.8L44 60L56.2 56.2Z" fill="#ffffff"/>
+  <circle cx="94" cy="30" r="5" fill="#fbbf24"/>
+  <circle cx="26" cy="84" r="4" fill="#38bdf8"/>
+</svg>
